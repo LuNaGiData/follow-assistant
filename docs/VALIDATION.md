@@ -18,7 +18,7 @@ Checked on 15 December 2026. These results describe the tested setup, not a gene
 
 An attempt to run the optional browser fixture locally with system Chrome failed during browser startup (process aborted; process termination also reported EPERM). The fixture assertions did not run in that attempt. This does not establish a defect in profile detection or a successful browser test.
 
-The optional fixture now uses Playwright's installed Chromium, matching the documented setup and the GitHub workflow. Its requests are intercepted with synthetic HTML; it does not send follows to Instagram. Check the GitHub Actions result for its independent outcome.
+The optional fixture now uses Playwright's installed Chromium, matching the documented setup and the GitHub workflow. Its requests are intercepted with synthetic HTML; it does not send follows to Instagram. The independent [GitHub Actions run](https://github.com/LuNaGiData/follow-assistant/actions/runs/49556177646) passed all 52 JavaScript tests, including the Chromium fixture, and all 3 Python isolation tests. An initial run exposed missing UTF-8 encoding in the synthetic page; that fixture was corrected before the successful run.
 
 ## Still not verified
 

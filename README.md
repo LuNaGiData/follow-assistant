@@ -90,7 +90,7 @@ Passing automated tests does not establish that current live platform layouts wo
 
 ## Publication status
 
-This source copy is a private review draft. A second-machine installation and final publication review are still outstanding. No public release has been made. The GitHub workflow runs fixture tests, not live platform actions.
+The source is publicly available under the MIT license as an experimental prototype. It is not a packaged desktop release. Installation on a second Mac and current live platform compatibility remain unverified. The GitHub workflow runs fixture tests, not live platform actions.
 
 The person-plus icon was generated with OpenAI's image generation tool. Its prompt is included in `assets/follow-icon-design.json`.
 
