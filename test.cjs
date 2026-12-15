@@ -305,7 +305,7 @@ test('Browser-Fixtures: Konto-Prüfung, Follow, bestehende Anfrage, unklarer Kli
       const label=name==='existing'?'Angefragt':'Folgen';
       const body=name==='blocked'?'Versuche es später erneut.':'';
       const script=name==='uncertain'?`this.disabled=true;window.recordClick('${name}');`:`this.textContent='Gefolgt';this.setAttribute('aria-label','Gefolgt „Pfeil nach unten“-Symbol');window.recordClick('${name}');`;
-      await route.fulfill({contentType:'text/html',body:`<!doctype html><html><body><nav><a href='/${account}/'>Profil</a></nav><main><header><h1>${name}</h1><button>Biografie mehr</button></header><div><button onclick="${script}">${label}</button><button>Nachricht senden</button></div><ul><li><button>Folgen</button></li></ul>${body}</main></body></html>`});
+      await route.fulfill({contentType:'text/html; charset=utf-8',body:`<!doctype html><html><head><meta charset="utf-8"></head><body><nav><a href='/${account}/'>Profil</a></nav><main><header><h1>${name}</h1><button>Biografie mehr</button></header><div><button onclick="${script}">${label}</button><button>Nachricht senden</button></div><ul><li><button>Folgen</button></li></ul>${body}</main></body></html>`});
     });
     const transfer=new Transfer(dir);
     transfer.context=context;transfer.page=await context.newPage();transfer.page.setDefaultTimeout(500);
