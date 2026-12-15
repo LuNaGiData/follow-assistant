@@ -4,6 +4,10 @@ A local desktop prototype for reviewing profile lists, following selected accoun
 
 Built as a personal experiment in developing and improving software with an AI coding assistant. It is an experimental project, not a finished consumer app or a guarantee of audience growth.
 
+![Follow Assistant demo with fictional profiles](docs/screenshots/demo.jpg)
+
+*Offline demo. All displayed profiles and statistics are illustrative.*
+
 ## What it does
 
 - Imports profile lists from supported exports or reads available profile lists.
@@ -25,7 +29,7 @@ The software is not affiliated with or endorsed by these platforms. Browser auto
 
 ## Requirements
 
-The project has been used on macOS. Other operating systems and a clean-machine installation have not yet been verified.
+The demo has been started on macOS from a fresh source copy with a separate Python environment. Dependencies were installed from the lockfile. This is not a test on a second Mac or a packaged application installer. See the [validation record](docs/VALIDATION.md).
 
 - Python 3.12 with Tkinter. Check with `python3 -m tkinter`.
 - Node.js 20 or newer and npm.
@@ -46,7 +50,7 @@ The demo displays **DEMO DATA**. It does not start a platform worker, connect ac
 From the project directory:
 
 ```sh
-npm install
+npm ci --ignore-scripts
 python3 app.py
 ```
 
@@ -86,7 +90,7 @@ Passing automated tests does not establish that current live platform layouts wo
 
 ## Publication status
 
-This source copy is a private review draft. A clean-machine installation, dependency lockfile and final publication review are still outstanding. No public release has been made.
+This source copy is a private review draft. A second-machine installation and final publication review are still outstanding. No public release has been made. The GitHub workflow runs fixture tests, not live platform actions.
 
 The person-plus icon was generated with OpenAI's image generation tool. Its prompt is included in `assets/follow-icon-design.json`.
 

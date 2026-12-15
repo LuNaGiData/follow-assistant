@@ -291,7 +291,7 @@ test('Folgen-Steuerung: Symbolzusatz, Lesebestätigung nach Reload und kein zwei
 test('Browser-Fixtures: Konto-Prüfung, Follow, bestehende Anfrage, unklarer Klick, Sperre', {skip:process.env.GC_BROWSER_TESTS!=='1'?'Optional: GC_BROWSER_TESTS=1 außerhalb der GUI-Sandbox setzen.':false}, async()=>{
   let lib;
   lib=require('playwright');
-  const browser=await lib.chromium.launch({channel:'chrome',headless:true});
+  const browser=await lib.chromium.launch({headless:true});
   const dir=temporary();
   try{
     const context=await browser.newContext();
