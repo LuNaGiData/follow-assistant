@@ -1,0 +1,28 @@
+# Local account data, sessions, exports and credentials
+.local/
+.preview/
+.env
+.env.*
+!.env.example
+*oauth*.json
+client_secret*.json
+credentials*.json
+followers*.json
+following.json
+*follow_requests.json
+history.json
+source-lists.json
+follower-snapshots.json
+last-profile-check.json
+exports/
+# Dependencies and generated files
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.bak
+*.zip
+*.log
+
+# Keep the original high-resolution icon local; UI-sized icons are included.
+assets/follow-assistant-icon.png

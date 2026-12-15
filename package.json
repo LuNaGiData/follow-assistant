@@ -1,0 +1,16 @@
+{
+  "name": "follow-assistant",
+  "private": true,
+  "version": "0.6.0-dev",
+  "description": "Review profiles, follow selected accounts and track follow-backs",
+  "dependencies": {
+    "playwright": "1.62.1"
+  },
+  "scripts": {
+    "test": "node --test test.cjs tiktok.test.cjs youtube.test.cjs metrics.test.cjs private-profile.test.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
